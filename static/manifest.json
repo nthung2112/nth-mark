@@ -1,0 +1,55 @@
+{
+	"name": "NTH Mark",
+	"short_name": "NTH Mark",
+	"description": "Privacy-first markdown editor for AI-generated content from ChatGPT, Claude, Gemini. Supports Mermaid diagrams, math equations, and code highlighting. 100% local, works offline.",
+	"start_url": "/",
+	"display": "standalone",
+	"display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+	"background_color": "#1a1a1a",
+	"theme_color": "#161b22",
+	"orientation": "any",
+	"scope": "/",
+	"lang": "en",
+	"dir": "ltr",
+	"categories": ["productivity", "utilities", "education", "developer tools"],
+	"iarc_rating_id": "",
+	"icons": [
+		{
+			"src": "./favicon.ico",
+			"sizes": "any",
+			"type": "image/svg+xml",
+			"purpose": "any"
+		},
+		{
+			"src": "./logo.webp",
+			"sizes": "512x512",
+			"type": "image/webp",
+			"purpose": "any maskable"
+		}
+	],
+	"shortcuts": [
+		{
+			"name": "New Document",
+			"short_name": "New",
+			"description": "Create a new markdown document",
+			"url": "/",
+			"icons": [
+				{
+					"src": "./favicon.ico",
+					"sizes": "96x96"
+				}
+			]
+		}
+	],
+	"related_applications": [],
+	"prefer_related_applications": false,
+	"share_target": {
+		"action": "/",
+		"method": "GET",
+		"enctype": "application/x-www-form-urlencoded",
+		"params": {
+			"title": "title",
+			"text": "text"
+		}
+	}
+}
